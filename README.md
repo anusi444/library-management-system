@@ -1,88 +1,80 @@
-<h1 align="center">📚 LIBRARY MANAGEMENT SYSTEM</h1>
+<h1 align="center">📚⚡ LIBRARY MANAGEMENT SYSTEM ⚡📚</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&size=32&center=true&vCenter=true&width=900&lines=SYSTEM+INITIALIZING...;LIBRARY+MANAGEMENT+SYSTEM;SMART+BOOK+TRACKING;POWERED+BY+SPRING+BOOT" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FFE0&size=35&center=true&vCenter=true&width=1000&lines=INITIALIZING+SYSTEM...;LOADING+LIBRARY+DATABASE...;SMART+BOOK+TRACKING+ONLINE;SECURE+ACCESS+GRANTED;WELCOME+TO+DIGITAL+LIBRARY" />
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="100%" />
+  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="100%" />
 </p>
 
 <p align="center">
-  <b>⚡ [ SYSTEM ACTIVE ] ⚡</b><br>
-  <i>Managing Knowledge • Faster • Smarter • Secure</i>
-</p>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SpringBoot-3.2.5-brightgreen?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Java-17-orange?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Security-Enabled-red?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Database-H2-blue?style=for-the-badge"/>
+  <b>🧠 DIGITAL LIBRARY CORE ACTIVE</b><br>
+  <i>Where Books Meet Technology • Smart • Secure • Scalable</i>
 </p>
 
 ---
 
-## 🚀 SYSTEM OVERVIEW
+## 🛰️ SYSTEM STATUS
 
-A powerful **Library Management System** built with **Spring Boot**, designed for:
-
-🔹 Role-Based Authentication
-🔹 Book & Author Management
-🔹 Issue / Return Tracking
-🔹 Secure Data Handling
-
----
-
-## ⚙️ CORE MODULES
-
-🧑‍💼 **ADMIN PANEL**
-
-* Manage Books & Authors
-* Track issued books
-* Control users
-
-👤 **USER PANEL**
-
-* View available books
-* Issue & return books
-
-🔐 **SECURITY LAYER**
-
-* Spring Security Authentication
-* Role-based access control
-
----
-
-## 🏗️ TECH STACK
-
-```bash
-Backend   → Spring Boot (Java 17)
-Frontend  → Thymeleaf
-Security  → Spring Security
-Database  → H2 Database
-ORM       → Spring Data JPA
+```diff
++ Server Status      : ONLINE
++ Database Status    : CONNECTED
++ Security Layer     : ACTIVE
++ Modules Loaded     : SUCCESS
 ```
 
 ---
 
-## 📂 PROJECT STRUCTURE
+## 🧩 SYSTEM MODULES
+
+🔐 **AUTH ENGINE**
 
 ```bash
-com.employee.library
-│
-├── config
-├── entity
-├── repository
-├── service
-├── controller
-└── templates
+→ Secure Login (Spring Security)
+→ Role-Based Access (Admin/User)
+→ Authentication Layer
+```
+
+📖 **LIBRARY ENGINE**
+
+```bash
+→ Add / Update / Delete Books
+→ Manage Authors
+→ Track Availability
+```
+
+📦 **ISSUE ENGINE**
+
+```bash
+→ Issue Books
+→ Return Books
+→ Maintain Records
 ```
 
 ---
 
-## ⚡ RUN SYSTEM
+## ⚡ TECH POWER
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,html,css" />
+</p>
+
+---
+
+## 🧬 ARCHITECTURE
+
+```mermaid
+graph TD
+A[User] --> B[Controller]
+B --> C[Service Layer]
+C --> D[Repository]
+D --> E[(Database)]
+```
+
+---
+
+## 🚀 RUN THE SYSTEM
 
 ```bash
 git clone https://github.com/your-username/library-management-system.git
@@ -94,58 +86,63 @@ cd library-management-system
 
 ## 🌐 ACCESS PORTAL
 
-👉 http://localhost:8080
+🔗 http://localhost:8080
 
 ---
 
-## 🔑 DEFAULT ACCESS
+## 🔑 LOGIN MATRIX
 
-| ROLE  | USERNAME | PASSWORD |
-| ----- | -------- | -------- |
-| ADMIN | admin    | admin123 |
-| USER  | user     | user123  |
+| ROLE        | ACCESS LEVEL   | CREDENTIALS      |
+| ----------- | -------------- | ---------------- |
+| 🧑‍💼 Admin | Full Control   | admin / admin123 |
+| 👤 User     | Limited Access | user / user123   |
 
 ---
 
 ## 📊 SYSTEM CAPABILITIES
 
-✔ Real-time Book Tracking
-✔ Secure Login System
-✔ Database Integration
-✔ Clean MVC Architecture
+```diff
++ Real-time Book Management
++ Secure Authentication System
++ Clean MVC Architecture
++ Fast Database Operations
+```
 
 ---
 
-## 🚀 FUTURE UPGRADES
+## 🧠 INTELLIGENCE FEATURES
 
-🔹 MySQL Integration
-🔹 REST API
-🔹 Dashboard Analytics
-🔹 Email Notifications
-
----
-
-## 🧠 LEARNING OUTCOME
-
-✔ Spring Boot Architecture
-✔ Role-Based Security
-✔ JPA Relationships
-✔ Full Stack Development
+🧩 Smart Data Handling
+⚡ Fast Processing
+🔒 Secure Access
+📊 Organized Records
 
 ---
 
-## 🤝 CONTRIBUTION
+## 🔮 FUTURE EVOLUTION
 
-Feel free to fork & improve 🚀
+```bash
+→ MySQL Integration
+→ REST API
+→ Dashboard Analytics
+→ Cloud Deployment
+→ Email Notifications
+```
 
 ---
 
-## 👨‍💻 AUTHOR
+## 🧑‍💻 DEVELOPER
 
-**Anurag Singh**
+<p align="center">
+  <img src="https://img.shields.io/badge/Anurag_Singh-Developer-blue?style=for-the-badge" />
+</p>
 
 ---
 
 <p align="center">
-  ⭐ STAR THIS PROJECT IF YOU LIKE IT ⭐
+  🚀 <b>STAR • FORK • BUILD • IMPROVE</b> 🚀
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=FFD700&size=20&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Keep+Building+Amazing+Projects+🔥" />
 </p>

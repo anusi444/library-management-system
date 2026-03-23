@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Library Login</title>
+  <meta charset="UTF-8">
+  <style>
+    body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0}
+    .box{width:380px;margin:80px auto;background:#fff;padding:30px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+    h2{text-align:center;color:#333}
+    input{width:100%;padding:10px;margin:10px 0;border:1px solid #ccc;border-radius:6px;box-sizing:border-box}
+    button{width:100%;padding:10px;background:#2f4f4f;color:#fff;border:none;border-radius:6px;cursor:pointer}
+    button:hover{background:#1f3636}
+    a{text-decoration:none;color:#2f4f4f}
+    p{text-align:center}
+    .msg{color:green;text-align:center}
+    .err{color:red;text-align:center}
+  </style>
+</head>
+<body>
+<div class="box">
+  <h2>Library Login</h2>
+
+  <p th:if="${param.logout}" class="msg">Logged out successfully</p>
+  <p th:if="${param.error}" class="err">Invalid username or password</p>
+
+  <form th:action="@{/login}" method="post">
+    <input type="text" name="username" placeholder="Enter username" required>
+    <input type="password" name="password" placeholder="Enter password" required>
+    <button type="submit">Login</button>
+  </form>
+
+  <p>New user? <a th:href="@{/register}">Register here</a></p>
+</div>
+</body>
+</html>

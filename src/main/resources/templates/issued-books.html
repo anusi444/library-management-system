@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Issued Books</title>
+    <meta charset="UTF-8">
+    <style>
+        body{font-family:Arial,sans-serif;background:#f5f7fa;margin:0}
+        .container{width:1100px;margin:40px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+        h2{text-align:center}
+        table{width:100%;border-collapse:collapse;margin-top:20px}
+        th,td{border:1px solid #ddd;padding:10px;text-align:center}
+        th{background:#2c3e50;color:#fff}
+        button{padding:8px 14px;background:#2c3e50;color:#fff;border:none;border-radius:6px;cursor:pointer}
+        button:hover{background:#1d2b36}
+        a{display:inline-block;margin-top:20px;text-decoration:none;color:#2c3e50}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Issued Books</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Book</th>
+            <th>User</th>
+            <th>Issue Date</th>
+            <th>Due Date</th>
+            <th>Return Date</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr th:each="record : ${records}">
+            <td th:text="${record.id}"></td>
+            <td th:text="${record.book.title}"></td>
+            <td th:text="${record.user.fullName}"></td>
+            <td th:text="${record.issueDate}"></td>
+            <td th:text="${record.dueDate}"></td>
+            <td th:text="${record.returnDate}"></td>
+            <td th:text="${record.returned ? 'Returned' : 'Issued'}"></td>
+            <td>
+                <form th:if="${!record.returned}" th:action="@{/admin/return/{id}(id=${record.id})}" method="post">
+                    <button type="submit">Return</button>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+    <a th:href="@{/home}">Back</a>
+</div>
+</body>
+</html>

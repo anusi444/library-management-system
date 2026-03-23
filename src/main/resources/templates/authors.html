@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Authors</title>
+    <meta charset="UTF-8">
+    <style>
+        body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0}
+        .container{width:900px;margin:40px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+        h2{text-align:center}
+        form{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;margin-bottom:25px}
+        input,button{padding:10px;border:1px solid #ccc;border-radius:6px}
+        button{background:#2f4f4f;color:#fff;border:none}
+        table{width:100%;border-collapse:collapse}
+        th,td{border:1px solid #ddd;padding:12px;text-align:center}
+        th{background:#2f4f4f;color:#fff}
+        a{display:inline-block;margin-top:20px;text-decoration:none;color:#2f4f4f}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Authors</h2>
+
+    <form th:action="@{/admin/authors/save}" th:object="${author}" method="post">
+        <input type="text" th:field="*{name}" placeholder="Author Name" required>
+        <input type="email" th:field="*{email}" placeholder="Author Email">
+        <button type="submit">Save Author</button>
+    </form>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+        <tr th:each="author : ${authors}">
+            <td th:text="${author.id}"></td>
+            <td th:text="${author.name}"></td>
+            <td th:text="${author.email}"></td>
+        </tr>
+    </table>
+
+    <a th:href="@{/admin/dashboard}">Back to Dashboard</a>
+</div>
+</body>
+</html>

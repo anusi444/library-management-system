@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Books</title>
+    <meta charset="UTF-8">
+    <style>
+        body{font-family:Arial,sans-serif;background:#eef2f7;margin:0}
+        .container{width:1000px;margin:40px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+        h2{text-align:center}
+        form{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr auto;gap:10px;margin-bottom:25px}
+        input,select,button{padding:10px;border:1px solid #ccc;border-radius:6px}
+        button{background:#34495e;color:#fff;border:none}
+        table{width:100%;border-collapse:collapse}
+        th,td{border:1px solid #ddd;padding:10px;text-align:center}
+        th{background:#34495e;color:#fff}
+        a{display:inline-block;margin-top:20px;text-decoration:none;color:#34495e}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Books</h2>
+
+    <form th:action="@{/admin/books/save}" th:object="${book}" method="post">
+        <input type="text" th:field="*{title}" placeholder="Book Title" required>
+        <input type="text" th:field="*{isbn}" placeholder="ISBN" required>
+        <input type="text" th:field="*{category}" placeholder="Category">
+        <input type="number" th:field="*{quantity}" placeholder="Quantity" required>
+        <select name="authorId" required>
+            <option value="">Select Author</option>
+            <option th:each="author : ${authors}" th:value="${author.id}" th:text="${author.name}"></option>
+        </select>
+        <button type="submit">Save Book</button>
+    </form>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>ISBN</th>
+            <th>Category</th>
+            <th>Quantity</th>
+            <th>Available</th>
+            <th>Author</th>
+        </tr>
+        <tr th:each="book : ${books}">
+            <td th:text="${book.id}"></td>
+            <td th:text="${book.title}"></td>
+            <td th:text="${book.isbn}"></td>
+            <td th:text="${book.category}"></td>
+            <td th:text="${book.quantity}"></td>
+            <td th:text="${book.availableCopies}"></td>
+            <td th:text="${book.author != null ? book.author.name : 'N/A'}"></td>
+        </tr>
+    </table>
+
+    <a th:href="@{/admin/dashboard}">Back to Dashboard</a>
+</div>
+</body>
+</html>

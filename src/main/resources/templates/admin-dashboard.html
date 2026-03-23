@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Dashboard</title>
+    <meta charset="UTF-8">
+    <style>
+        body{font-family:Arial,sans-serif;background:#f5f7fa;margin:0}
+        .container{width:700px;margin:50px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+        h2{text-align:center;color:#2c3e50}
+        .menu{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:30px}
+        a{display:block;text-align:center;padding:15px;background:#2c3e50;color:#fff;text-decoration:none;border-radius:8px}
+        a:hover{background:#1d2b36}
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Admin Dashboard</h2>
+    <div class="menu">
+        <a th:href="@{/admin/authors}">Manage Authors</a>
+        <a th:href="@{/admin/books}">Manage Books</a>
+        <a th:href="@{/admin/users}">View Users</a>
+        <a th:href="@{/admin/issue}">Issue Book</a>
+        <a th:href="@{/admin/issued-books}">View Issue Records</a>
+        <a th:href="@{/logout}">Logout</a>
+    </div>
+</div>
+</body>
+</html>
